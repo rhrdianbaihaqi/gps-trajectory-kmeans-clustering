@@ -1,0 +1,12 @@
+EVALUASI CLUSTERING K-MEANS
+
+K-Means adalah metode unsupervised learning.
+Accuracy, Precision, Recall, dan F1-score tidak digunakan langsung karena tidak ada label target asli.
+Silhouette Score digunakan untuk mengukur kualitas pemisahan cluster.
+Inertia menunjukkan total jarak data terhadap centroid cluster.
+
+Jumlah cluster: 3
+Inertia: 2.273595
+Silhouette Score: 0.592446
+Davies-Bouldin Score: 0.708942
+Calinski-Harabasz Score: 184.962967

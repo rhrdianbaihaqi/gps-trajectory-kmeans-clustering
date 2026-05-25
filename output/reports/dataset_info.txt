@@ -1,0 +1,53 @@
+INFORMASI DATASET GPS TRAJECTORIES
+
+5 data pertama:
+
+   id  id_android      speed      time  distance  rating  rating_bus  rating_weather  car_or_bus linha
+0   1           0  19.210586  0.138049     2.652       3           0               0           1   NaN
+1   2           0  30.848229  0.171485     5.290       3           0               0           1   NaN
+2   3           1  13.560101  0.067699     0.918       3           0               0           2   NaN
+3   4           1  19.766679  0.389544     7.700       3           0               0           2   NaN
+4   8           0  25.807401  0.154801     3.995       2           0               0           1   NaN
+
+
+Info dataset:
+
+<class 'pandas.DataFrame'>
+RangeIndex: 163 entries, 0 to 162
+Data columns (total 10 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   id              163 non-null    int64  
+ 1   id_android      163 non-null    int64  
+ 2   speed           163 non-null    float64
+ 3   time            163 non-null    float64
+ 4   distance        163 non-null    float64
+ 5   rating          163 non-null    int64  
+ 6   rating_bus      163 non-null    int64  
+ 7   rating_weather  163 non-null    int64  
+ 8   car_or_bus      163 non-null    int64  
+ 9   linha           80 non-null     str    
+dtypes: float64(3), int64(6), str(1)
+memory usage: 12.9 KB
+
+
+Jumlah baris dan kolom: 163 baris, 10 kolom
+
+
+Nama kolom:
+
+id, id_android, speed, time, distance, rating, rating_bus, rating_weather, car_or_bus, linha
+
+
+Jumlah missing value per kolom:
+
+id                 0
+id_android         0
+speed              0
+time               0
+distance           0
+rating             0
+rating_bus         0
+rating_weather     0
+car_or_bus         0
+linha             83
